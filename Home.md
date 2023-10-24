@@ -1,4 +1,4 @@
-# Silly little seal game
+# My first silly little game
 
 ### English
 This is my first shot at making a game. I did this some time ago using just Java and now im working on a much bigger and complex Unity project. 
