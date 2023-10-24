@@ -11,8 +11,8 @@ How to play:
 
 The arrow keys are used to move around, hold space to run or roll if you have the required item. Press Z to interact with items and NPCs and X to shoot a projectile.
 
-### Spanish
-Esta es mi primera toma de contacto con el desarrollo de un juego. Hice este proyecto hace un tiempo usando solamente Java y ahora estoy trabajando en un proyecto más grande y complejor en Unity.
+### Español
+Esta es mi primera toma de contacto con el desarrollo de videojuegos. Hice este proyecto hace un tiempo usando solamente Java y ahora estoy trabajando en un proyecto más grande y complejo en Unity.
 
 Para que el juego funcione, debes instalar Java SDK 17 o superior. Puedes descargarlo gratuitamente aquí antes de ejecutar el juego:
 https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html
